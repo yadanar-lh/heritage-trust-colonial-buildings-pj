@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heritage</title>
+
+   <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+   <link rel="stylesheet" href="./style.css">
+  <style>
+
+
+  
+  </style>
+</head>
+<body>
+  <!-- Nav bar  -->
+<div class="newspaper-nav">
+  <div class="nav-logo">
+    HERITAGE<span>TRUST</span>
+  </div>
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <i class="fas fa-bars"></i>
+  </label>
+  
+  <div class="nav-links">
+    <a href="./index.html" class="nav-link">HOME</a>
+    <a href="./about_us.html" class="nav-link">ABOUT</a>
+    <a href="./heritage.html" class="nav-link active">HERITAGE
+       <span class="active-marker"></span>
+    </a>
+    <a href="./insights.html" class="nav-link">INSIGHTS</a>
+    <a href="./contact_us.html" class="nav-link">CONTACT</a>
+    <a href="#login-modal" class="nav-link login">LOGIN</a>
+    <a href="#register-modal-perfect" class="nav-link register">SIGNUP</a>
+  </div>
+</div>
+
+ <!-- login modal -->
+<div class="login-modal" id="login-modal">
+  <div class="modal-content">
+    <!-- Close button - links to # -->
+    <a href="#" class="modal-close">
+      <i class="fa-solid fa-xmark"></i>
+    </a>
+
+    <!-- Modal header -->
+    <div class="modal-header">
+      <div class="modal-title">WELCOME BACK</div>
+      <div class="modal-subtitle">SIGN IN TO YOUR ACCOUNT</div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash"></div>
+
+    <!-- COMPACT LOGIN FORM -->
+    <form>
+      <div class="form-grid">
+        <!-- Username or Email -->
+        <div class="form-group">
+          <label class="form-label">USERNAME OR EMAIL</label>
+          <input type="text" class="form-input" placeholder="heritage_witness@telegram.mm" required>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label class="form-label">PASSWORD</label>
+          <input type="password" class="form-input" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <!-- Remember me & Forgot password -->
+      <div class="row-options">
+        <div class="remember-me">
+          <input type="checkbox" id="remember">
+          <label for="remember">Remember me</label>
+        </div>
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn-submit">
+        <i class="fas fa-sign-in-alt" style="margin-right: 0.5rem;"></i> LOGIN
+      </button>
+
+      <!-- Register link -->
+      <div class="register-link">
+        DON'T HAVE AN ACCOUNT? <a href="#register-modal-perfect">REGISTER</a>
+      </div>
+
+      <!-- Vintage stamps -->
+      <div style="display: flex; justify-content: flex-end; margin-top: 0.5rem;">
+        <span class="vintage-stamp"><i class="fas fa-feather"></i> 1971</span>
+        <span class="vintage-stamp" style="transform: rotate(1deg);"><i class="fas fa-hand-holding-heart"></i> TRUST</span>
+      </div>
+
+      <!-- Demo notice -->
+      <div class="demo-notice">
+        <i class="fas fa-newspaper"></i> For demo: use any credentials
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Register Modal -->
+<div class="modal-vintage-perfect" id="register-modal-perfect">
+  <div class="modal-content-perfect">
+    <!-- Close button - links to # -->
+    <a href="#" class="modal-close-perfect">
+      <i class="fas fa-times"></i>
+    </a>
+
+    <!-- Modal header - perfectly sized -->
+    <div class="modal-header-perfect">
+      <div class="modal-title-perfect">SIGN UP</div>
+      <div class="modal-subtitle-perfect">JOIN THE HERITAGE TRUST</div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash-perfect"></div>
+
+    <!-- PERFECTLY SIZED REGISTER FORM -->
+    <form>
+      <div class="form-grid-perfect">
+        <!-- Name row - First & Last -->
+        <div class="name-row-perfect">
+          <div class="form-group-perfect">
+            <label class="form-label-perfect">FIRST NAME</label>
+            <input type="text" class="form-input-perfect" placeholder="Thant" required>
+          </div>
+          <div class="form-group-perfect">
+            <label class="form-label-perfect">LAST NAME</label>
+            <input type="text" class="form-input-perfect" placeholder="Lwin" required>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">EMAIL</label>
+          <input type="email" class="form-input-perfect" placeholder="your@telegram.mm" required>
+        </div>
+
+        <!-- Username -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">USERNAME</label>
+          <input type="text" class="form-input-perfect" placeholder="heritage_witness" required>
+        </div>
+
+        <!-- Password row -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">PASSWORD</label>
+          <input type="password" class="form-input-perfect" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">CONFIRM</label>
+          <input type="password" class="form-input-perfect" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <!-- Simple terms checkbox -->
+      <div class="terms-checkbox-perfect">
+        <input type="checkbox" id="terms-perfect">
+        <label for="terms-perfect">
+          I agree to <a href="#">Terms</a> & <a href="#">Privacy</a>
+        </label>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn-submit-perfect">
+        <i class="fas fa-pen-nib" style="margin-right: 0.5rem;"></i> REGISTER
+      </button>
+
+      <!-- Login link -->
+      <div class="login-link-perfect">
+        HAVE AN ACCOUNT? <a href="#login-modal">LOGIN</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <!-- ========== MAIN CONTAINER ========== -->
+  <div class="web-container">
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section style="border-bottom: none; padding-bottom: 1rem;">
+      <div class="headline-xl fade-in">
+        <span>COLONIAL</span> CHRONICLES<br>DOWNTOWN MYANMAR
+      </div>
+      <div class="section-strap">
+        <span>◼︎ FOUNDING STORIES · CURRENT CONDITIONS</span>
+        <span class="badge-red">16 BUILDINGS</span>
+      </div>
+    </section>
+
+    <!-- ========== TIMELINE GALLERY ========== -->
+    <div id="timeline" class="timeline-preview fade-in">
+      <div class="timeline-title">⌇ TIMELINE GALLERY ⌇ CLICK ANY CARD TO EXPLORE</div>
+      
+      <div class="timeline-container">
+        
+        <!-- Building 1: Secretariat (left side) - 1889 -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#secretariat-session'">
+              <div class="timeline-image img-secretariat"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">SECRETARIAT</span>
+                <span class="timeline-year">1889</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#secretariat-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 2: Former Safaer's (right side) - 1900s -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#former-safaer-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#former-safaer-session'">
+              <div class="timeline-image img-safaer"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">SAFAER'S</span>
+                <span class="timeline-year">1900s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 3: Strand Hotel (left side) - 1901 -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#strand-session'">
+              <div class="timeline-image img-strandhotel"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">STRAND HOTEL</span>
+                <span class="timeline-year">1901</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#strand-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 4: Yangon General Hospital (right side) - 1905 -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#ygh-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#ygh-session'">
+              <div class="timeline-image img-ygh"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">YANGON GENERAL</span>
+                <span class="timeline-year">1905</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 5: Central Post Office (left side) - 1908 -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#central-post-office-session'">
+              <div class="timeline-image img-cpo"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">CENTRAL POST OFFICE</span>
+                <span class="timeline-year">1908</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#central-post-office-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 6: High Court (right side) - 1911 -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#high-court-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#high-court-session'">
+              <div class="timeline-image img-highcourt"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">HIGH COURT</span>
+                <span class="timeline-year">1911</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 7: Custom House (left side) - 1915 -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#custom-house-session'">
+              <div class="timeline-image img-customhouse"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">CUSTOM HOUSE</span>
+                <span class="timeline-year">1915</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#custom-house-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 8: Tejoomal (right side) - 1910s (between 1910-1919) -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#tejoomal-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#tejoomal-session'">
+              <div class="timeline-image img-tejoomal"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">TEOJOOMAL</span>
+                <span class="timeline-year">1910s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 9: Former Immigration (left side) - 1910s -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#former-immigration-session'">
+              <div class="timeline-image img-immigration"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">IMMIGRATION OFFICE</span>
+                <span class="timeline-year">1910s</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#former-immigration-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 10: Inland Water Transport (right side) - 1920s -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#inland-water-transport-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#inland-water-transport-session'">
+              <div class="timeline-image img-inlandwater"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">IWT BUILDING</span>
+                <span class="timeline-year">1920s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 11: Port Authority (left side) - 1920s -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#port-authority-session'">
+              <div class="timeline-image img-portauthority"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">PORT AUTHORITY</span>
+                <span class="timeline-year">1920s</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#port-authority-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 12: Police Commissioner (right side) - 1920s -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#police-commissioner-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#police-commissioner-session'">
+              <div class="timeline-image img-police"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">POLICE HQ</span>
+                <span class="timeline-year">1920s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 13: Rander House (left side) - 1920s -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#rander-house-session'">
+              <div class="timeline-image img-rander"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">RANDER HOUSE</span>
+                <span class="timeline-year">1920s</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#rander-house-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 14: Bogyoke Market (right side) - 1926 -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#bogyoke-market-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#bogyoke-market-session'">
+              <div class="timeline-image img-bogyoke"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">BOGYOKE MARKET</span>
+                <span class="timeline-year">1926</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Building 15: City Hall (left side) - 1936 -->
+        <div class="timeline-item">
+          <div class="timeline-left">
+            <div class="timeline-card" onclick="location.href='#city-hall-session'">
+              <div class="timeline-image img-cityhall"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">CITY HALL</span>
+                <span class="timeline-year">1936</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-dot" onclick="location.href='#city-hall-session'"></div>
+          <div class="timeline-right"></div>
+        </div>
+
+        <!-- Building 16: Myanmar Railways (right side) - 1954 -->
+        <div class="timeline-item">
+          <div class="timeline-left"></div>
+          <div class="timeline-dot" onclick="location.href='#myanma-railways-session'"></div>
+          <div class="timeline-right">
+            <div class="timeline-card" onclick="location.href='#myanma-railways-session'">
+              <div class="timeline-image img-railways"></div>
+              <div class="timeline-info">
+                <span class="timeline-name">RAILWAYS HQ</span>
+                <span class="timeline-year">1954</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="carousel-instruction" style="text-align: center; margin-top: 2rem; font-family: 'Courier New', monospace; color: #5c2e2a;">
+        ← click any card or dot to jump to its full story ↓
+      </div>
+    </div>
+
+    <!-- ========== BUILDING SESSIONS (all fully responsive, no overflow) ========== -->
+<div id="secretariat-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">SECRETARIAT</span>
+        <span class="building-meta"><span class="building-year">1889</span><span class="building-style">VICTORIAN</span></span>
+      </div>
+      <div class="building-image img-secretariat"></div>
+      <div class="building-text">
+        <p>The cornerstone of the Secretariat was laid in 1889 by the British Raj, designed by the architectural firm Hoyne & Jackson. Constructed entirely of hand-fired red brick and Burmese teak, it was intended as the administrative heart of Lower Burma. Over 2,000 workers, many from local villages, laboured for four years to complete the sprawling complex. The building originally housed the office of the Chief Commissioner and later became the seat of the pre-independence legislature. Aung San and other independence leaders delivered speeches within its halls. The building's distinctive Italianate clock tower was added in 1905 and remains a landmark visible from across the city.</p>
+        <p>After the 1962 coup, the building fell into gradual disrepair. By the 1970s, roof leaks had become chronic. The 1980s saw partial abandonment. Today, the Secretariat stands empty—its grand staircases rotting, its colonnaded corridors home only to pigeons and stray dogs. The eastern wing collapsed partially in 2012. A 2019 survey found 48% structural integrity remains, though urgent intervention is needed within five years. The government has proposed conversion into a heritage hotel, but no funds have materialised. The building's foundation shows signs of settlement, and many of the original teak beams are infested with termites. Despite its condition, it remains the most photographed colonial building in Yangon.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">CRITICAL</span><span class="condition-desc">Roof collapse imminent · Foundation unstable</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Hoyne & Jackson</span></div>
+      </div>
+    </div>
+
+    <div id="former-safaer-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">FORMER SAFAER'S BUILDING</span>
+        <span class="building-meta"><span class="building-year">1900s</span><span class="building-style">COLONIAL COMMERCIAL</span></span>
+      </div>
+      <div class="building-image img-safaer reverse"></div>
+      <div class="building-text">
+        <p>This imposing structure, dating from the turn of the 20th century, was once Safaer's, a legendary department store in colonial Rangoon. It was the destination for luxury goods—silks, perfumes, and fine European imports—catering to the city's elite and wealthy visitors. The building's grand scale, with its high ceilings and large display windows, was designed to showcase merchandise in a manner unheard of at the time. Its name was synonymous with quality and sophistication, a cornerstone of the city's early retail history.</p>
+        <p>Today, the building bears no trace of its glamorous past. It is now a functional, somewhat chaotic structure housing numerous small businesses, from textile traders to electronics shops. The grand interiors have been subdivided into a labyrinth of small stalls. The facade, while still retaining its basic form, is cluttered with signage and makeshift additions. It is a classic example of a building that has been completely absorbed by the informal economy, its original purpose and grandeur all but forgotten beneath the layers of commercial activity that keep it alive.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR</span><span class="condition-desc">Heavily altered · Occupied · Original features lost</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="strand-hotel-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">STRAND HOTEL</span>
+        <span class="building-meta"><span class="building-year">1901</span><span class="building-style">VICTORIAN</span></span>
+      </div>
+      <div class="building-image img-strandhotel "></div>
+      <div class="building-text">
+        <p>Originally built in 1901 by the famous hotelier Sarkies Brothers, the Strand Hotel was designed by John Darwood to be the premier luxury hotel in the East. This elegant four-storey building, with its whitewashed facade and deep verandas, quickly earned the nickname "the finest hostelry east of Suez." It catered to the elite of the British Empire—authors, royalty, and businessmen—offering a level of service and opulence that was unmatched in the region. Its grand lobby, high-ceilinged rooms, and ballroom became the setting for the social life of colonial Rangoon.</p>
+        <p>After decades of decline following the war and nationalisation, the Strand was meticulously restored in the 1990s and returned to its former glory. It remains a functioning five-star hotel, one of the few colonial buildings in Yangon to have been fully and sympathetically restored. Its condition is excellent, with modern amenities discreetly integrated into the historic structure. While it now caters to a new generation of international travellers, it stands as a living museum of colonial-era luxury, a perfectly preserved time capsule on the bustling Strand Road.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">EXCELLENT</span><span class="condition-desc">Fully restored · Operational hotel</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>John Darwood</span></div>
+      </div>
+    </div>
+
+    <div id="ygh-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">YANGON GENERAL HOSPITAL</span>
+        <span class="building-meta"><span class="building-year">1905</span><span class="building-style">COLONIAL</span></span>
+      </div>
+      <div class="building-image img-ygh reverse"></div>
+      <div class="building-text">
+        <p>The main building of Yangon General Hospital, with its long, colonnaded verandas and distinctive domed central block, was opened in 1905. It was designed as a modern medical facility for its time, replacing an older, inadequate structure. The vast complex, spread over several blocks, was intended to bring modern medicine to the populace of Rangoon. Its architecture, with high ceilings and deep verandas, was carefully planned for ventilation and cooling in the tropical climate. It quickly became the premier teaching hospital in the country, training generations of Burmese doctors and nurses.</p>
+        <p>Now one of the busiest hospitals in Southeast Asia, the building is under immense strain. It is perpetually overcrowded, with patients spilling out onto the historic verandas. The infrastructure is pushed to its limits, with outdated plumbing and electrical systems struggling to cope. While the facade is maintained, the interior is a mix of original fabric and improvised adaptations. The building is a poignant symbol of the challenges facing Myanmar—a grand colonial institution still serving a vital public need, but buckling under the weight of demand and a lack of resources.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR / OVERBURDENED</span><span class="condition-desc">Overcrowded · Infrastructure strained · Operational</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="central-post-office-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">CENTRAL POST OFFICE</span>
+        <span class="building-meta"><span class="building-year">1908</span><span class="building-style">VICTORIAN</span></span>
+      </div>
+      <div class="building-image img-cpo "></div>
+      <div class="building-text">
+        <p>Completed in 1908, this grand edifice on the corner of Strand Road and Pansodan Street was built to be the central hub for all postal and telegraphic communications in Burma. Its striking red-brick facade, featuring a tall corner tower and elaborate stone carvings, was designed to convey reliability and permanence. For over a century, it has been the place where the nation's letters, parcels, and telegrams have been sorted and dispatched. The vast public hall inside, with its soaring ceiling and long wooden counters, is a remarkable, almost cathedral-like space dedicated to communication.</p>
+        <p>Remarkably, the building still serves its original function as the Central Post Office. While the volume of telegrams has ceased, it remains a vital public institution. Its condition is surprisingly good, thanks to its continuous use. The exterior has been repainted and maintained, and the public hall, while showing its age, is in solid shape. It stands as a unique example of a colonial public building that has never lost its purpose, a continuous thread connecting the communications of the British Raj to the postcards and packages of modern-day Yangon.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">GOOD</span><span class="condition-desc">Fully operational · Well-maintained</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>John Begg</span></div>
+      </div>
+    </div>
+
+    <div id="high-court-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">HIGH COURT BUILDING</span>
+        <span class="building-meta"><span class="building-year">1911</span><span class="building-style">VICTORIAN</span></span>
+      </div>
+      <div class="building-image img-highcourt reverse"></div>
+      <div class="building-text">
+        <p>Designed by James Ransome and completed in 1911, this grand edifice was built to house the High Court of Judicature for Lower Burma. Its deep red sandstone and brick construction, punctuated by a massive central clock tower and numerous smaller spires and turrets, gives it a distinctly Gothic Revival character, intended to evoke the authority and permanence of British law. The building's sprawling layout, with its labyrinthine corridors and soaring courtrooms, was one of the most ambitious public works projects of its era in the city. For generations, it was the stage for the most significant legal proceedings in the land.</p>
+        <p>Now housing the Yangon Region High Court, the building continues its judicial function, though time has not been kind to its infrastructure. The original electrical wiring is a fire hazard, and the plumbing is antiquated. Many of the magnificent stained-glass windows have been replaced with plain glass, and the stonework of the towers is eroded and in need of expert repair. Despite these challenges, the courtrooms retain their solemn atmosphere, and efforts are made to keep the building operational, a silent witness to over a century of legal history.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR</span><span class="condition-desc">Operational · Antiquated systems · Stonework erosion</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>James Ransome</span></div>
+      </div>
+    </div>
+
+    <div id="custom-house-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">CUSTOM HOUSE</span>
+        <span class="building-meta"><span class="building-year">1915</span><span class="building-style">QUEEN ANNE</span></span>
+      </div>
+      <div class="building-image img-customhouse "></div>
+      <div class="building-text">
+        <p>Completed in 1915, this striking red-brick and stone building was designed by the consulting architect to the Government of India, John Begg. It was conceived as a symbol of imperial commercial power, standing proudly on the banks of the Yangon River to oversee the flow of goods into Burma. Its Queen Anne-style architecture, characterised by intricate brickwork, terracotta tiles, and a prominent corner tower, was a departure from the more rigid Victorian styles that preceded it. For over a century, it served as the office for the collection of customs duties, its long verandas looking out onto the busy port.</p>
+        <p>The building remains one of the best-preserved colonial structures in Yangon, largely because it has been continuously occupied and maintained by the Customs Department. While its exterior is in good condition, the constant vibration from heavy traffic on Strand Road and the nearby river has taken a toll. The interiors still feature original teak staircases and fireplaces, though many of the vast office spaces are now subdivided. It stands as a testament to the durability of Begg's design and the importance of consistent upkeep, even as the riverfront it once lorded over has become quieter.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">GOOD</span><span class="condition-desc">Well-maintained · Minor structural vibration</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>John Begg</span></div>
+      </div>
+    </div>
+
+    <div id="tejoomal-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">THE TEOJOOMAL BUILDING</span>
+        <span class="building-meta"><span class="building-year">1910s</span><span class="building-style">COLONIAL COMMERCIAL</span></span>
+      </div>
+      <div class="building-image img-tejoomal reverse"></div>
+      <div class="building-text">
+        <p>One of the most beautiful commercial buildings in Yangon, the Tejoomal Building was constructed in the early 1910s by a wealthy Sindhi merchant family. Located on a prominent corner in the heart of the downtown commercial district, it was designed to impress. Its facade is a masterpiece of intricate stucco work, featuring classical columns, ornate pediments, and delicate floral motifs. It housed trading offices on the upper floors and bustling retail spaces on the ground floor, serving as a hub for the city's vibrant Indian merchant community.</p>
+        <p>Today, the building remains in use, with shops and businesses operating from its ground floor. However, its condition is fragile. The exquisite stucco work is crumbling and cracked, with chunks missing entirely. Many of the original windows have been replaced, and a tangle of electrical wires mars its facade. While the structure is still sound, the decorative elements are in urgent need of conservation. It stands as a faded beauty, a testament to the city's commercial past that is slowly being eroded by time and neglect.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">POOR</span><span class="condition-desc">Crumbling stucco · Occupied · Needs urgent conservation</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="former-immigration-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">FORMER IMMIGRATION OFFICE</span>
+        <span class="building-meta"><span class="building-year">1910s</span><span class="building-style">COLONIAL</span></span>
+      </div>
+      <div class="building-image img-immigration "></div>
+      <div class="building-text">
+        <p>Located on the corner of Pansodan and Merchant Streets, this restrained but elegant building once housed the Immigration Department, a key node in the colonial administration's control of movement into and out of Burma. Its design is typical of the early 20th-century commercial and administrative style, with a strong rhythm of arched windows and stout columns. For decades, it was a place of permits, passes, and the paperwork of empire, later serving the same function for the independent Burmese state. Its location placed it at the heart of the city's bureaucratic quarter.</p>
+        <p>Now vacated by the government, the building stands empty and forlorn. Its windows are dark, many of them broken or boarded up. The paint is heavily faded and peeling, revealing the aging stucco beneath. The ground floor arcade, once a public walkway, is now a neglected space. While the structure appears sound, it is a prime example of a once-important colonial building left to decay, awaiting a new purpose that has not yet arrived, its future as uncertain as the political landscape that surrounds it.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">POOR</span><span class="condition-desc">Vacant · Deteriorating · Windows broken</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="inland-water-transport-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">INLAND WATER TRANSPORT BUILDING</span>
+        <span class="building-meta"><span class="building-year">1920s</span><span class="building-style">COLONIAL</span></span>
+      </div>
+      <div class="building-image img-inlandwater reverse"></div>
+      <div class="building-text">
+        <p>Erected in the 1920s along the Strand Road waterfront, this long, low-slung building served as the headquarters for the Inland Water Transport system, the lifeline of colonial and post-colonial Burma. Its design was purely functional, with wide archways on the ground floor to allow for the movement of cargo and a series of first-floor offices with long verandas overlooking the river. It was from here that the vast fleet of steamers and barges was managed, vessels that carried rice, teak, and passengers along the Irrawaddy and its tributaries, connecting the heart of the country to the global trade networks of the port.</p>
+        <p>Today, the building still belongs to the state-run Inland Water Transport department, but it has a forlorn air. The paint is faded and peeling, and many of the archways are now sealed with corrugated iron. Parts of the building are used as offices and dormitories for workers, while other sections lie empty, their wooden floors creaking under the weight of neglect. The waterfront it faces has changed dramatically, with the construction of a road and wall cutting it off from direct river access, leaving the building as a quiet monument to a bygone era of riverine commerce.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">POOR</span><span class="condition-desc">Neglected facade · Partially occupied · Deteriorating</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="port-authority-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">PORT AUTHORITY BUILDING</span>
+        <span class="building-meta"><span class="building-year">1920s</span><span class="building-style">COLONIAL</span></span>
+      </div>
+      <div class="building-image img-portauthority "></div>
+      <div class="building-text">
+        <p>Sitting at the very edge of the Yangon River, this distinctive building with its rounded facade and clock tower was the nerve centre of the Port of Rangoon. Built in the 1920s, it housed the administrative offices of the Port Commissioners, who managed the bustling docks, warehouses, and shipping traffic. Its strategic location allowed officials to observe the comings and goings of vessels directly from their offices. The architecture, with its clean lines and large windows, was designed to combat the tropical heat, while its prominent position on the waterfront asserted the authority of the port's administration.</p>
+        <p>The building remains the headquarters of the Myanma Port Authority, but its condition reflects the decline in shipping that once passed its doorstep. The exterior is in reasonable repair, but the interior is dated, with a labyrinth of cramped offices and outdated facilities. The clock in its tower has long been silent. However, its location and solid construction mean it is not beyond saving, and it remains one of the most iconic structures on the Yangon skyline, a sentinel over the river that once made the city rich.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR</span><span class="condition-desc">Occupied · Interior dated · Clock tower inactive</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="police-commissioner-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">POLICE COMMISSIONER'S BUILDING</span>
+        <span class="building-meta"><span class="building-year">1920s</span><span class="building-style">COLONIAL</span></span>
+      </div>
+      <div class="building-image img-police reverse"></div>
+      <div class="building-text">
+        <p>Located on a prominent site near the Sule Pagoda, this formidable building was constructed in the 1920s to house the office of the Police Commissioner, the head of law enforcement in the city. Its architecture is stern and imposing, with heavy stonework, a central clock tower, and arched entrances that project an image of unassailable authority. It was from here that the colonial police force, and later the Myanmar Police Force, directed its operations. The building stands as a physical embodiment of the state's power to enforce order.</p>
+        <p>Still serving as the police headquarters, the building remains a high-security zone. Its condition is fair, with the exterior maintained to a functional standard. The interior is a bustling, crowded workspace. However, its age is showing, and like many government buildings, it suffers from a lack of modern amenities and the constant pressure of overuse. The clock tower, a local landmark, is often out of service. It continues its original function, a fortress of law and order in the heart of the bustling city.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR</span><span class="condition-desc">Operational · High security · Aging interior</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="rander-house-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">RANDER HOUSE</span>
+        <span class="building-meta"><span class="building-year">1920s</span><span class="building-style">ART DECO</span></span>
+      </div>
+      <div class="building-image img-rander "></div>
+      <div class="building-text">
+        <p>Built in the 1920s by the Rander community—Muslims from Gujarat, India—this building is a rare and exquisite example of Art Deco architecture in Yangon. Its curved facade, following the bend of the street, is adorned with stylised geometric patterns, chevrons, and floral reliefs typical of the style. It was more than just a commercial building; it was a community landmark, housing businesses and a social hall for the Rander community, who were prominent in Yangon's trading and civic life. It represented their prosperity and integration into the city's fabric.</p>
+        <p>The building still stands but is in a deeply precarious state. The ground floor is occupied by small shops, but the upper floors, including the community hall, are largely abandoned. The stunning Art Deco features are obscured by decades of dirt, grime, and makeshift repairs. There are signs of structural stress, and water damage is evident. Without a concerted preservation effort, this unique piece of Yangon's architectural and social history risks being lost forever, a quiet casualty of the city's relentless change.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">CRITICAL</span><span class="condition-desc">Abandoned upper floors · Structural stress · Art Deco features obscured</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="bogyoke-market-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">BOGYOKE AUNG SAN MARKET</span>
+        <span class="building-meta"><span class="building-year">1926</span><span class="building-style">COLONIAL / ART DECO</span></span>
+      </div>
+      <div class="building-image img-bogyoke reverse"></div>
+      <div class="building-text">
+        <p>Originally known as Scott's Market, this vast and bustling structure was completed in 1926. Designed in a blend of colonial and emerging Art Deco styles, its yellow-brick facade and clock tower have become one of Yangon's most beloved symbols. It was built to consolidate numerous street vendors into a single, modern market. Its cruciform layout, with wide aisles and a central dome, was designed to facilitate the flow of shoppers. For nearly a century, it has been the city's premier marketplace, a place where everything from jewellery and art to food and fabrics is bought and sold.</p>
+        <p>The market is in remarkably good condition and is one of the city's top tourist destinations. It underwent significant restoration and repainting in the 1990s, which has been well-maintained. The structure is sound, and the market is a vibrant, thriving hub of commerce every day except Monday. While the stalls are modern, the building itself is a beautifully preserved example of a colonial-era public market. Its success demonstrates how heritage buildings can remain relevant and economically viable when properly managed and embraced by the community.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">GOOD</span><span class="condition-desc">Vibrant and operational · Well-maintained</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>Unknown</span></div>
+      </div>
+    </div>
+
+    <div id="city-hall-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">YANGON CITY HALL</span>
+        <span class="building-meta"><span class="building-year">1936</span><span class="building-style">COLONIAL / PANODAY</span></span>
+      </div>
+      <div class="building-image img-cityhall reverse"></div>
+      <div class="building-text">
+        <p>The foundation stone was laid in 1925, but the building that stands today was completed in 1936, a bold fusion of British reinforced concrete and traditional Burmese tiered roofs, designed by Burmese architect U Tin. It was built on the site of the old Ripon Hall, with the intention of creating a civic landmark that married colonial engineering with local identity. The massive structure, with its central clock tower and arched windows, became the seat of the Yangon City Development Committee. For decades, it has been the symbolic centre of the city's administration, with its grand balcony serving as a stage for both colonial proclamations and, later, addresses by Myanmar's leaders on State occasions.</p>
+        <p>Decades of monsoon rains and heavy use have left their mark on the building. The exterior white stucco requires constant repainting and patching, with sections revealing the underlying brickwork. The interior, once grand, suffers from overcrowding and outdated electrical systems. A major renovation in the early 2000s restored some of its facade, but many interior offices remain cramped and in a state of functional disrepair. Despite its role as a working government hub, the building faces the constant challenge of balancing its heritage with the demands of a modern bureaucracy.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR</span><span class="condition-desc">Ongoing maintenance · Interior overcrowded</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>U Tin</span></div>
+      </div>
+    </div>
+
+    <div id="myanma-railways-session" class="building-session">
+      <div class="building-header">
+        <span class="building-title">MYANMA RAILWAYS HEADQUARTERS</span>
+        <span class="building-meta"><span class="building-year">1954</span><span class="building-style">MID-CENTURY MODERN</span></span>
+      </div>
+      <div class="building-image img-railways"></div>
+      <div class="building-text">
+        <p>Completed in 1954, this is one of the most significant post-independence buildings in Yangon. Designed by a Burmese architect, it marked a departure from colonial styles, embracing a modernist, utilitarian aesthetic. Its long, symmetrical form with clean lines and a central clock tower was built to consolidate the administration of the national railway system. It represented progress and a new, independent future for the country's transport network. The building was a symbol of the state's ambition to modernise and move beyond its colonial past.</p>
+        <p>Still serving as the headquarters for Myanma Railways, the building is a bustling hub of activity. Its condition is fair, with the wear and tear of constant use evident throughout. The interior is functional but aging, with a dense network of offices and communication systems. The clock tower remains a local landmark. However, the building faces challenges from a lack of sustained investment in its maintenance, and its vast footprint requires constant care to keep it operational, standing as a monument to the hopes of a newly independent nation.</p>
+      </div>
+      <div class="building-status-block">
+        <div class="building-condition"><span class="condition-tag">FAIR</span><span class="condition-desc">Operational · Aging infrastructure · Busy</span></div>
+        <div class="building-architect"><span class="architect-label">ARCHITECT:</span><span>U Kyaw Mya</span></div>
+      </div>
+    </div>
+
+    <!-- ========== FOOTNOTE ========== -->
+    <section style="border-bottom: none; padding: 1rem 0;">
+      <div style="background: #dad2c7; padding: 1.5rem; border-left: 8px solid #b85c4a; font-family: 'Courier New', monospace; text-align: center; border: 2px solid #2b2b2b; border-left-width: 10px; box-shadow: 6px 6px 0 #5a3630;">
+        <span style="font-size: 1.2rem; font-weight: 900; letter-spacing: 3px;">⚲ 60 ADDITIONAL BUILDINGS NOT SHOWN</span>
+        <p style="margin-top: 0.5rem; font-family: 'Times New Roman', serif; font-size: 1rem;">The complete archive includes the Law Courts, Rowe & Co., Sofaer's Building, Baptist Mission Press, and dozens more. Each with its own chronicle of foundation and decay.</p>
+      </div>
+    </section>
+
+  </div> 
+
+  <!-- Disclaimer -->
+<div class="disclaimer-banner">
+  <div class="disclaimer-content">
+    <span class="disclaimer-text">CLASS PROJECT DISCLAIMER</span>
+  </div>
+  <div class="disclaimer-message">
+    <div class="disclaimer-message-track">
+      <div class="disclaimer-message-content">
+        <span>THIS WEBSITE IS A STUDENT PROJECT FOR EDUCATIONAL PURPOSES ONLY. ALL CONTENT, INCLUDING HISTORICAL FACTS, BUILDING CONDITIONS, AND ARCHIVAL MATERIALS, MAY CONTAIN INACCURACIES OR FICTIONAL ELEMENTS. </span>
+        <span class="disclaimer-emphasis">NOT AN ACTUAL ARTICLE OR OFFICIAL HERITAGE PUBLICATION.</span>
+        <span> • </span>
+      </div>
+      <div class="disclaimer-message-content">
+        <span>THIS WEBSITE IS A STUDENT PROJECT FOR EDUCATIONAL PURPOSES ONLY. ALL CONTENT, INCLUDING HISTORICAL FACTS, BUILDING CONDITIONS, AND ARCHIVAL MATERIALS, MAY CONTAIN INACCURACIES OR FICTIONAL ELEMENTS. </span>
+        <span class="disclaimer-emphasis">NOT AN ACTUAL ARTICLE OR OFFICIAL HERITAGE PUBLICATION.</span>
+        <span> • </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class="light-vintage-footer">
+    <!-- Main grid -->
+    <div class="footer-grid">
+      <!-- Column 1: About & Contact -->
+      <div class="footer-col">
+        <div class="footer-logo">
+          DOWTOWN<span>HERITAGE</span>
+        </div>
+        <div class="footer-about">
+          Documenting and preserving Myanmar's colonial and Burmese architectural legacy since 1971. A non-profit, volunteer-led trust.
+        </div>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>No. 42, Pansodan Street, Yangon</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+95 1 23478 (Downtowner desk)</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>heritage@downtowner.org.mm</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Fri 09:00–17:00</span>
+          </div>
+        </div>
+        <div class="footer-stamp">
+          <i class="fas fa-stamp"></i> EST. 1971
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <div class="footer-heading">EXPLORE</div>
+        <ul class="footer-links">
+          <li><a href="./index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="./about_us.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="./heritage.html"><i class="fas fa-chevron-right"></i> Heritages</a></li>
+          <li><a href="./insights.html"><i class="fas fa-chevron-right"></i>Insights</a></li>
+          <li><a href="./contact_us.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Resources -->
+      <div class="footer-col">
+        <div class="footer-heading">RESOURCES</div>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Photo Archive</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Oral Histories</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Research Papers</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Annual Reports</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Press Coverage</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Heritage Map</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Social & Newsletter -->
+      <div class="footer-col">
+        <div class="footer-heading">FOLLOW</div>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Flickr"><i class="fab fa-flickr"></i></a>
+        </div>
+
+        <div class="footer-heading" style="margin-top: 1rem;">NEWSLETTER</div>
+        <div class="footer-newsletter">
+          <p style="font-family: 'Times New Roman', serif; font-size: 0.9rem; margin-bottom: 0.6rem; color: #2b2b2b;">
+            Get monthly updates on our work.
+          </p>
+          <div class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="your@telegram.mm">
+            <button class="newsletter-button"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash"></div>
+
+    <!-- Footer bottom with legal links -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        <i class="far fa-copyright"></i> 1973–2025 DOWTOWN MYANMAR HERITAGE TRUST
+      </div>
+      <div class="footer-legal">
+        <a href="#">PRIVACY POLICY</a>
+        <a href="#">COOKIE POLICY</a>
+        <a href="#">TERMS & CONDITIONS</a>
+        <a href="#">ACCESSIBILITY</a>
+        <a href="#">SITEMAP</a>
+      </div>
+    </div>
+
+    <!-- Vintage credit line -->
+    <div style="text-align: center; margin-top: 1rem; font-size: 0.7rem; color: #5c2e2a; border-top: 1px dashed #b85c4a; padding-top: 1rem;">
+      <i class="fas fa-newspaper"></i> SET IN HOT METAL · PRINTED ON RECLAIMED NEWSprint · ALL PHOTOGRAPHS SIMULATED IN GREYSCALE
+    </div>
+  </footer>
+</body>
+</html>

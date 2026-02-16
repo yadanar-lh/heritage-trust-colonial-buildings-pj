@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+   <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+   
+  </style>
+</head>
+<body>
+  <!-- Nav bar  -->
+<div class="newspaper-nav">
+  <div class="nav-logo">
+    HERITAGE<span>TRUST</span>
+  </div>
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <i class="fas fa-bars"></i>
+  </label>
+  
+  <div class="nav-links">
+    <a href="./index.html" class="nav-link">HOME</a>
+    <a href="./about_us.html" class="nav-link">ABOUT</a>
+    <a href="./heritage.html" class="nav-link">HERITAGE</a>
+    <a href="./insights.html" class="nav-link">INSIGHTS</a>
+    <a href="./contact_us.html" class="nav-link active">CONTACT
+       <span class="active-marker"></span>
+    </a>
+    <a href="#login-modal" class="nav-link login">LOGIN</a>
+    <a href="#register-modal-perfect" class="nav-link register">SIGNUP</a>
+  </div>
+</div>
+
+ <!-- login modal -->
+<div class="login-modal" id="login-modal">
+  <div class="modal-content">
+    <!-- Close button - links to # -->
+    <a href="#" class="modal-close">
+      <i class="fa-solid fa-xmark"></i>
+    </a>
+
+    <!-- Modal header -->
+    <div class="modal-header">
+      <div class="modal-title">WELCOME BACK</div>
+      <div class="modal-subtitle">SIGN IN TO YOUR ACCOUNT</div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash"></div>
+
+    <!-- COMPACT LOGIN FORM -->
+    <form>
+      <div class="form-grid">
+        <!-- Username or Email -->
+        <div class="form-group">
+          <label class="form-label">USERNAME OR EMAIL</label>
+          <input type="text" class="form-input" placeholder="heritage_witness@telegram.mm" required>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label class="form-label">PASSWORD</label>
+          <input type="password" class="form-input" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <!-- Remember me & Forgot password -->
+      <div class="row-options">
+        <div class="remember-me">
+          <input type="checkbox" id="remember">
+          <label for="remember">Remember me</label>
+        </div>
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn-submit">
+        <i class="fas fa-sign-in-alt" style="margin-right: 0.5rem;"></i> LOGIN
+      </button>
+
+      <!-- Register link -->
+      <div class="register-link">
+        DON'T HAVE AN ACCOUNT? <a href="#register-modal-perfect">REGISTER</a>
+      </div>
+
+      <!-- Vintage stamps -->
+      <div style="display: flex; justify-content: flex-end; margin-top: 0.5rem;">
+        <span class="vintage-stamp"><i class="fas fa-feather"></i> 1971</span>
+        <span class="vintage-stamp" style="transform: rotate(1deg);"><i class="fas fa-hand-holding-heart"></i> TRUST</span>
+      </div>
+
+      <!-- Demo notice -->
+      <div class="demo-notice">
+        <i class="fas fa-newspaper"></i> For demo: use any credentials
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Register Modal -->
+<div class="modal-vintage-perfect" id="register-modal-perfect">
+  <div class="modal-content-perfect">
+    <!-- Close button - links to # -->
+    <a href="#" class="modal-close-perfect">
+      <i class="fas fa-times"></i>
+    </a>
+
+    <!-- Modal header - perfectly sized -->
+    <div class="modal-header-perfect">
+      <div class="modal-title-perfect">SIGN UP</div>
+      <div class="modal-subtitle-perfect">JOIN THE HERITAGE TRUST</div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash-perfect"></div>
+
+    <!-- PERFECTLY SIZED REGISTER FORM -->
+    <form>
+      <div class="form-grid-perfect">
+        <!-- Name row - First & Last -->
+        <div class="name-row-perfect">
+          <div class="form-group-perfect">
+            <label class="form-label-perfect">FIRST NAME</label>
+            <input type="text" class="form-input-perfect" placeholder="Thant" required>
+          </div>
+          <div class="form-group-perfect">
+            <label class="form-label-perfect">LAST NAME</label>
+            <input type="text" class="form-input-perfect" placeholder="Lwin" required>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">EMAIL</label>
+          <input type="email" class="form-input-perfect" placeholder="your@telegram.mm" required>
+        </div>
+
+        <!-- Username -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">USERNAME</label>
+          <input type="text" class="form-input-perfect" placeholder="heritage_witness" required>
+        </div>
+
+        <!-- Password row -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">PASSWORD</label>
+          <input type="password" class="form-input-perfect" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">CONFIRM</label>
+          <input type="password" class="form-input-perfect" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <!-- Simple terms checkbox -->
+      <div class="terms-checkbox-perfect">
+        <input type="checkbox" id="terms-perfect">
+        <label for="terms-perfect">
+          I agree to <a href="#">Terms</a> & <a href="#">Privacy</a>
+        </label>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn-submit-perfect">
+        <i class="fas fa-pen-nib" style="margin-right: 0.5rem;"></i> REGISTER
+      </button>
+
+      <!-- Login link -->
+      <div class="login-link-perfect">
+        HAVE AN ACCOUNT? <a href="#login-modal">LOGIN</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+  <!-- ========== MAIN CONTAINER ========== -->
+  <div class="web-container">
+
+    <!-- ========== PAGE HEADER ========== -->
+    <section style="border-bottom: none; padding-bottom: 1rem;">
+      <div class="headline-xl fade-in">
+        <span>CONTACT</span> · JOIN THE<br>HERITAGE TRUST
+      </div>
+      <div class="section-strap">
+        <span>◼︎ YOUR HANDS CAN HOLD HISTORY</span>
+        <span class="badge-red">VOLUNTEERS NEEDED</span>
+      </div>
+    </section>
+
+    <!-- ========== HERO SESSION — SEDUCTION ========== -->
+    <section id="hero-contact" class="contact-section">
+      <div class="hero-seduction fade-in">
+        <p>
+          <strong>You.</strong> Yes, you standing there, reading this crumbling newspaper of ours. 
+          You've felt it—the pull of old teak, the whisper of faded stucco, the silent plea of a 
+          century-old facade begging not to be forgotten. <em>We need you.</em>
+        </p>
+        <p>
+          Not your money. Not your fame. <strong>Your hands. Your eyes. Your voice.</strong> 
+          The Secretariat's walls are weeping. Bahadur Shah's arches are sighing. 
+          The High Court's clock stopped in '88—but our work hasn't. 
+          Join the rag-tag crew of archivists, dreamers, and stubborn old souls who believe 
+          that every cracked window tells a story worth saving.
+        </p>
+        <p style="font-size: 1.6rem; font-family: 'Impact', sans-serif; color: #732c2c; text-align: center; margin-top: 1.5rem;">
+          HISTORY DOESN'T SAVE ITSELF.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== TWO-COLUMN GRID (NARROWER FORM + INSPIRATION&MAP) ========== -->
+    <section id="volunteer-form" class="contact-section">
+      <div class="headline-large">
+        <span style="background:#2b2b2b; color:#f0e9e0; padding:0 12px;">VOLUNTEER</span> · BECOME A WITNESS
+      </div>
+      <div class="section-strap">
+        <span>◼︎ TELL US ABOUT YOURSELF</span>
+        <span class="badge-red">ALL HANDS WELCOME</span>
+      </div>
+
+      <div class="two-column-grid">
+        <!-- Column 1: Narrower Form -->
+        <div class="volunteer-form">
+          <form>
+            <div class="form-grid">
+              <!-- name -->
+              <div class="form-group">
+                <label class="form-label">YOUR NAME</label>
+                <input type="text" class="form-input" placeholder="e.g. U Thant Lwin" required>
+              </div>
+              <!-- email -->
+              <div class="form-group">
+                <label class="form-label">EMAIL</label>
+                <input type="email" class="form-input" placeholder="your@telegram.mm" required>
+              </div>
+              <!-- phone -->
+              <div class="form-group">
+                <label class="form-label">PHONE</label>
+                <input type="tel" class="form-input" placeholder="01-23478">
+              </div>
+              <!-- age -->
+              <div class="form-group">
+                <label class="form-label">AGE</label>
+                <input type="number" class="form-input" placeholder="18-100" min="16" max="100">
+              </div>
+              <!-- experience (selection) -->
+              <div class="form-group">
+                <label class="form-label">VOLUNTEER EXPERIENCE</label>
+                <select class="form-select">
+                  <option>None, but eager</option>
+                  <option>Temple volunteer</option>
+                  <option>Heritage experience</option>
+                  <option>Community organizer</option>
+                  <option>Professional</option>
+                </select>
+              </div>
+              <!-- areas (checkbox) -->
+              <div class="form-group">
+                <label class="form-label">AREAS OF INTEREST</label>
+                <div class="checkbox-group">
+                  <div class="checkbox-option">
+                    <input type="checkbox" id="area1" value="documentation">
+                    <label for="area1">Docs</label>
+                  </div>
+                  <div class="checkbox-option">
+                    <input type="checkbox" id="area2" value="cleaning">
+                    <label for="area2">Clean</label>
+                  </div>
+                  <div class="checkbox-option">
+                    <input type="checkbox" id="area3" value="research">
+                    <label for="area3">Research</label>
+                  </div>
+                  <div class="checkbox-option">
+                    <input type="checkbox" id="area4" value="tours">
+                    <label for="area4">Tours</label>
+                  </div>
+                  <div class="checkbox-option">
+                    <input type="checkbox" id="area5" value="advocacy">
+                    <label for="area5">Advocacy</label>
+                  </div>
+                  <div class="checkbox-option">
+                    <input type="checkbox" id="area6" value="repairs">
+                    <label for="area6">Repairs</label>
+                  </div>
+                </div>
+              </div>
+              <!-- why interested (radio) -->
+              <div class="form-group">
+                <label class="form-label">WHY INTERESTED?</label>
+                <div class="radio-group">
+                  <div class="radio-option">
+                    <input type="radio" name="why" id="why1" value="family">
+                    <label for="why1">Family</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" name="why" id="why2" value="beauty">
+                    <label for="why2">Beauty</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" name="why" id="why3" value="history">
+                    <label for="why3">History</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" name="why" id="why4" value="future">
+                    <label for="why4">Future</label>
+                  </div>
+                  <div class="radio-option">
+                    <input type="radio" name="why" id="why5" value="other">
+                    <label for="why5">Other</label>
+                  </div>
+                </div>
+              </div>
+              <!-- textarea -->
+              <div class="form-group">
+                <label class="form-label">YOUR STORY</label>
+                <textarea class="form-textarea" placeholder="I remember..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="form-submit">SEND TELEGRAM</button>
+          </form>
+        </div>
+
+        <!-- Column 2: Inspiration + Map (combined) -->
+        <div class="right-column">
+          <!-- Inspiration Block -->
+          <div class="inspiration-block">
+            <div class="inspiration-quote">
+              “THE BUILDINGS<br>ARE SPEAKING.”
+            </div>
+            <div class="inspiration-text">
+              We are not looking for perfect résumés. We are looking for people who hear the whispers of old teak, who feel the weight of a century in every crack. Your hands, your eyes, your voice—that's all you need.
+            </div>
+            <div class="inspiration-author">
+              — U THANT LWIN, FOUNDER
+            </div>
+            <div class="inspiration-stats">
+              <span>✜ 66 BUILDINGS DOCUMENTED</span>
+              <span>✜ 42 ACTIVE VOLUNTEERS</span>
+              <span>✜ 3,200 HOURS GIVEN (1973)</span>
+            </div>
+          </div>
+
+          <!-- Map Block -->
+          <div class="map-block">
+            <div class="map-container">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3819.472899769439!2d96.15616947507136!3d16.77456818400658!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1ecb8c3f8c3c7%3A0x5b5c5b5c5b5c5b5c!2sPansodan%20Street%2C%20Yangon!5e0!3m2!1sen!2smm!4v1700000000000!5m2!1sen!2smm" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="map-caption">
+              HERITAGE TRUST HQ
+            </div>
+            <div class="map-address">
+              No. 42, Pansodan Street<br>
+              Yangon · Former Baptist Mission Press
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY WAIT? SESSION ========== -->
+    <section id="why-wait" class="contact-section">
+      <div class="headline-large">
+        <span style="background:#2b2b2b; color:#f0e9e0; padding:0 12px;">WHY WAIT?</span> · TOMORROW IS LATE
+      </div>
+      <div class="section-strap">
+        <span>◼︎ THE WALLS WON'T STAND FOREVER</span>
+        <span class="badge-red">ACT NOW</span>
+      </div>
+
+      <div class="why-wait-grid">
+        <div class="why-wait-card">
+          <div class="why-wait-icon"><i class="fa-regular fa-hourglass"></i></div>
+          <div class="why-wait-title">TIME IS SHORT</div>
+          <div class="why-wait-text">
+            Every monsoon, another cornice falls. Another teak beam softens.
+          </div>
+        </div>
+
+         <div class="why-wait-card">
+          <div class="why-wait-icon"><i class="fa-solid fa-code-merge"></i></div>
+          <div class="why-wait-title">YOU ARE NOT ALONE</div>
+          <div class="why-wait-text">
+            Sixty volunteers meet every Saturday. Join them.
+          </div>
+        </div>
+       
+        <div class="why-wait-card">
+          <div class="why-wait-icon"><i class="fa-solid fa-book"></i></div>
+          <div class="why-wait-title">YOUR NAME IN HISTORY</div>
+          <div class="why-wait-text">
+            Every volunteer is listed in our annual report.
+          </div>
+        </div>
+      </div>
+
+      <div class="why-wait-quote">
+        "The best time to save a building was fifty years ago. The second best time is today."
+        <br>
+        <span style="font-family: 'Courier New', monospace; font-size: 0.8rem;">—— U Thant Lwin, 1973</span>
+      </div>
+    </section>
+
+    <!-- ========== FOOTNOTE ========== -->
+    <section style="border-bottom: none; padding: 1rem 0;">
+      <div style="background: #dad2c7; padding: 1.2rem; border-left: 8px solid #b85c4a; font-family: 'Courier New', monospace; text-align: center; border: 2px solid #2b2b2b; border-left-width: 10px; box-shadow: 5px 5px 0 #5a3630; overflow: hidden;">
+        <span style="font-size: 1rem; font-weight: 900; letter-spacing: 3px;" class="news-ticker">✜ WE REPLY TO EVERY TELEGRAM WITHIN A WEEK ✜</span>
+      </div>
+    </section>
+
+  </div> 
+
+  <!-- Disclaimer -->
+<div class="disclaimer-banner">
+  <div class="disclaimer-content">
+    <span class="disclaimer-text">CLASS PROJECT DISCLAIMER</span>
+  </div>
+  <div class="disclaimer-message">
+    <div class="disclaimer-message-track">
+      <div class="disclaimer-message-content">
+        <span>THIS WEBSITE IS A STUDENT PROJECT FOR EDUCATIONAL PURPOSES ONLY. ALL CONTENT, INCLUDING HISTORICAL FACTS, BUILDING CONDITIONS, AND ARCHIVAL MATERIALS, MAY CONTAIN INACCURACIES OR FICTIONAL ELEMENTS. </span>
+        <span class="disclaimer-emphasis">NOT AN ACTUAL ARTICLE OR OFFICIAL HERITAGE PUBLICATION.</span>
+        <span> • </span>
+      </div>
+      <div class="disclaimer-message-content">
+        <span>THIS WEBSITE IS A STUDENT PROJECT FOR EDUCATIONAL PURPOSES ONLY. ALL CONTENT, INCLUDING HISTORICAL FACTS, BUILDING CONDITIONS, AND ARCHIVAL MATERIALS, MAY CONTAIN INACCURACIES OR FICTIONAL ELEMENTS. </span>
+        <span class="disclaimer-emphasis">NOT AN ACTUAL ARTICLE OR OFFICIAL HERITAGE PUBLICATION.</span>
+        <span> • </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- Footer -->
+  <footer class="light-vintage-footer">
+    <!-- Main grid -->
+    <div class="footer-grid">
+      <!-- Column 1: About & Contact -->
+      <div class="footer-col">
+        <div class="footer-logo">
+          DOWTOWN<span>HERITAGE</span>
+        </div>
+        <div class="footer-about">
+          Documenting and preserving Myanmar's colonial and Burmese architectural legacy since 1971. A non-profit, volunteer-led trust.
+        </div>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>No. 42, Pansodan Street, Yangon</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+95 1 23478 (Downtowner desk)</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>heritage@downtowner.org.mm</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Fri 09:00–17:00</span>
+          </div>
+        </div>
+        <div class="footer-stamp">
+          <i class="fas fa-stamp"></i> EST. 1971
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <div class="footer-heading">EXPLORE</div>
+        <ul class="footer-links">
+          <li><a href="./index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="./about_us.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="./heritage.html"><i class="fas fa-chevron-right"></i> Heritages</a></li>
+          <li><a href="./insights.html"><i class="fas fa-chevron-right"></i>Insights</a></li>
+          <li><a href="./contact_us.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Resources -->
+      <div class="footer-col">
+        <div class="footer-heading">RESOURCES</div>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Photo Archive</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Oral Histories</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Research Papers</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Annual Reports</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Press Coverage</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Heritage Map</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Social & Newsletter -->
+      <div class="footer-col">
+        <div class="footer-heading">FOLLOW</div>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Flickr"><i class="fab fa-flickr"></i></a>
+        </div>
+
+        <div class="footer-heading" style="margin-top: 1rem;">NEWSLETTER</div>
+        <div class="footer-newsletter">
+          <p style="font-family: 'Times New Roman', serif; font-size: 0.9rem; margin-bottom: 0.6rem; color: #2b2b2b;">
+            Get monthly updates on our work.
+          </p>
+          <div class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="your@telegram.mm">
+            <button class="newsletter-button"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash"></div>
+
+    <!-- Footer bottom with legal links -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        <i class="far fa-copyright"></i> 1973–2025 DOWTOWN MYANMAR HERITAGE TRUST
+      </div>
+      <div class="footer-legal">
+        <a href="#">PRIVACY POLICY</a>
+        <a href="#">COOKIE POLICY</a>
+        <a href="#">TERMS & CONDITIONS</a>
+        <a href="#">ACCESSIBILITY</a>
+        <a href="#">SITEMAP</a>
+      </div>
+    </div>
+
+    <!-- Vintage credit line -->
+    <div style="text-align: center; margin-top: 1rem; font-size: 0.7rem; color: #5c2e2a; border-top: 1px dashed #b85c4a; padding-top: 1rem;">
+      <i class="fas fa-newspaper"></i> SET IN HOT METAL · PRINTED ON RECLAIMED NEWSprint · ALL PHOTOGRAPHS SIMULATED IN GREYSCALE
+    </div>
+  </footer>
+</body>
+</html>

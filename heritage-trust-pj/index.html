@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+    <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+  <!-- Nav bar  -->
+<div class="newspaper-nav">
+  <div class="nav-logo">
+    HERITAGE<span>TRUST</span>
+  </div>
+
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-hamburger">
+    <i class="fas fa-bars"></i>
+  </label>
+  
+  <div class="nav-links">
+    <a href="./index.html" class="nav-link active">HOME 
+      <span class="active-marker"></span>
+    </a>
+    <a href="./about_us.html" class="nav-link">ABOUT</a>
+    <a href="./heritage.html" class="nav-link">HERITAGE</a>
+    <a href="./insights.html" class="nav-link">INSIGHTS</a>
+    <a href="./contact_us.html" class="nav-link">CONTACT</a>
+    <a href="#login-modal" class="nav-link login">LOGIN</a>
+    <a href="#register-modal-perfect" class="nav-link register">SIGNUP</a>
+  </div>
+</div>
+
+ <!-- login modal -->
+<div class="login-modal" id="login-modal">
+  <div class="modal-content">
+    <!-- Close button - links to # -->
+    <a href="#" class="modal-close">
+      <i class="fa-solid fa-xmark"></i>
+    </a>
+
+    <!-- Modal header -->
+    <div class="modal-header">
+      <div class="modal-title">WELCOME BACK</div>
+      <div class="modal-subtitle">SIGN IN TO YOUR ACCOUNT</div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash"></div>
+
+    <!-- COMPACT LOGIN FORM -->
+    <form>
+      <div class="form-grid">
+        <!-- Username or Email -->
+        <div class="form-group">
+          <label class="form-label">USERNAME OR EMAIL</label>
+          <input type="text" class="form-input" placeholder="heritage_witness@telegram.mm" required>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label class="form-label">PASSWORD</label>
+          <input type="password" class="form-input" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <!-- Remember me & Forgot password -->
+      <div class="row-options">
+        <div class="remember-me">
+          <input type="checkbox" id="remember">
+          <label for="remember">Remember me</label>
+        </div>
+        <a href="#" class="forgot-link">Forgot password?</a>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn-submit">
+        <i class="fas fa-sign-in-alt" style="margin-right: 0.5rem;"></i> LOGIN
+      </button>
+
+      <!-- Register link -->
+      <div class="register-link">
+        DON'T HAVE AN ACCOUNT? <a href="#register-modal-perfect">REGISTER</a>
+      </div>
+
+      <!-- Vintage stamps -->
+      <div style="display: flex; justify-content: flex-end; margin-top: 0.5rem;">
+        <span class="vintage-stamp"><i class="fas fa-feather"></i> 1971</span>
+        <span class="vintage-stamp" style="transform: rotate(1deg);"><i class="fas fa-hand-holding-heart"></i> TRUST</span>
+      </div>
+
+      <!-- Demo notice -->
+      <div class="demo-notice">
+        <i class="fas fa-newspaper"></i> For demo: use any credentials
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Register Modal -->
+<div class="modal-vintage-perfect" id="register-modal-perfect">
+  <div class="modal-content-perfect">
+    <!-- Close button - links to # -->
+    <a href="#" class="modal-close-perfect">
+      <i class="fas fa-times"></i>
+    </a>
+
+    <!-- Modal header - perfectly sized -->
+    <div class="modal-header-perfect">
+      <div class="modal-title-perfect">SIGN UP</div>
+      <div class="modal-subtitle-perfect">JOIN THE HERITAGE TRUST</div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash-perfect"></div>
+
+    <!-- PERFECTLY SIZED REGISTER FORM -->
+    <form>
+      <div class="form-grid-perfect">
+        <!-- Name row - First & Last -->
+        <div class="name-row-perfect">
+          <div class="form-group-perfect">
+            <label class="form-label-perfect">FIRST NAME</label>
+            <input type="text" class="form-input-perfect" placeholder="Thant" required>
+          </div>
+          <div class="form-group-perfect">
+            <label class="form-label-perfect">LAST NAME</label>
+            <input type="text" class="form-input-perfect" placeholder="Lwin" required>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">EMAIL</label>
+          <input type="email" class="form-input-perfect" placeholder="your@telegram.mm" required>
+        </div>
+
+        <!-- Username -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">USERNAME</label>
+          <input type="text" class="form-input-perfect" placeholder="heritage_witness" required>
+        </div>
+
+        <!-- Password row -->
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">PASSWORD</label>
+          <input type="password" class="form-input-perfect" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group-perfect">
+          <label class="form-label-perfect">CONFIRM</label>
+          <input type="password" class="form-input-perfect" placeholder="••••••••" required>
+        </div>
+      </div>
+
+      <!-- Simple terms checkbox -->
+      <div class="terms-checkbox-perfect">
+        <input type="checkbox" id="terms-perfect">
+        <label for="terms-perfect">
+          I agree to <a href="#">Terms</a> & <a href="#">Privacy</a>
+        </label>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit" class="btn-submit-perfect">
+        <i class="fas fa-pen-nib" style="margin-right: 0.5rem;"></i> REGISTER
+      </button>
+
+      <!-- Login link -->
+      <div class="login-link-perfect">
+        HAVE AN ACCOUNT? <a href="#login-modal">LOGIN</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+ 
+  <div class="web-container">
+
+   <!-- Hero Session -->
+    <section id="hero" >
+      <div class="headline-xl slide-in">
+        <span>DOWNTOWN</span> MYANMAR<br>HERITAGE AT RISK
+      </div>
+      <div class="section-strap ">
+        <span >◼︎ Architectural Buildings in Yangon (Rangoon)</span>
+        <a href="./heritage.html" class="bounce-alternate-infinite" style="text-decoration: none;"><span class="badge-red">✜ SEE THE LIST</span></a>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-pic">
+          <div class="pic-image photo-sec"></div>
+          <div class="pic-caption">◼︎ SECRETARIAT · 1889</div>
+        </div>
+        <div class="hero-pic" >
+          <div class="pic-image photo-str"></div>
+          <div class="pic-caption">◼︎ STRAND · 1901</div>
+        </div>
+        <div class="hero-pic" >
+          <div class="pic-image photo-ch"></div>
+          <div class="pic-caption">◼︎ YANGON CITY HALL · 1926</div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 1.2rem;">
+        <div style="font-size: 1.7rem; font-weight: 900; font-family: 'Impact', sans-serif; text-transform: uppercase; border-left: 12px solid #b85c4a; padding: 1rem; background: #d6cdc2; border: 2px solid #2b2b2b; border-left-width: 16px; flex: 2; margin-right: 2rem;">
+          “THEIR IRON PILLARS, TEAK STAIRS — ARCHIVES OF OUR SOUL.”
+        </div>
+        <div style="flex: 1; text-align: right;">
+          <a href="./heritage.html"  class="cta-button">DEFEND THE OLD</a>
+        </div>
+      </div>
+    <div class="footer-meta">
+  <span>⏺ 1970S ARCHIVE · HERITAGE TRUST</span>
+  <a href="#decay" class="survey-button"><span>✜ VIEW SURVEY</span></a>
+</div>
+    </section>
+
+    <!-- Voice Of Session-->
+    <section id="witness">
+      <div class="headline-large" >
+        <span style="background:#2b2b2b; color:#efefef; padding:0 12px;">VOICE OF</span> · DR. THANT MYINT-U
+      </div>
+      <div class="section-strap" >
+        <span>◼︎ “ITS PRESERVATION IS ESSENTIAL TO REMEMBERING MYANMAR’S PAST.”</span>
+        <span class="badge">ORAL HISTORY</span>
+      </div>
+
+      <div class="witness-block">
+        <div class="portrait">
+          <div class="portrait-img"></div>
+          <div style="font-family:'Courier New',monospace; margin-top:0.7rem; font-size:0.7rem; font-weight:900; border-top:1px dashed #b85c4a; padding-top:0.4rem;">
+            ⚲ Image credit @Kyaw Phyo Tha
+          </div>
+        </div>
+        <div class="witness-quote">
+         “THE SECRETARIAT IS NOT JUST A BUILDING — IT’S ONE OF THE MOST BEAUTIFUL AND HISTORICALLY SIGNIFICANT STRUCTURES IN ASIA. ”
+          <div style="font-size: 1rem; font-family: 'Courier New', monospace; margin-top: 1rem; color: #5c3d36; letter-spacing: 2px;">
+            Dr.THANT MYINT-U
+            <div>HISTORIAN AND FOUNDER OF THE YANGON HERITAGE TRUST</div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top: 2rem; padding: 0.8rem; background: #d4c9bc; border-left: 10px solid #8a5348; font-family: 'Courier New', monospace; font-size: 0.85rem;">
+     He has highlighted the importance of protecting such sites, which hold immense historical, cultural, and urban value, against uncontrolled development and privatization. 
+        <div style="margin-top:0.8rem;">
+          <a href="./insights.html#videos" target="_blank" class="link-learn">→ LISTEN TO FULL INTERVIEW</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Endangered List Session -->
+    <section id="endangered">
+      <div class="headline-large">
+        <span style="background:#2b2b2b; color:#efefef; padding:0 12px;">THE ENDANGERED</span> LIST · 1973
+      </div>
+      <div class="section-strap">
+        <span>◼ THREE FACADES ON THE BRINK · MUGSHOT EDITION</span>
+        <span class="badge-red">IMMEDIATE ACTION</span>
+      </div>
+
+      <div class="endanger-grid">
+        <div class="threat-card" >
+          <div class="card-photo photo-sec2"></div>
+          <div class="building-name">SECRETARIAT</div>
+          <div style="font-family:'Courier New',monospace; margin:0.5rem 0; font-size:0.8rem;">1889</div>
+          <span class="threat-tag-red">⚑ CRITICAL · ROOF COLLAPSE</span>
+        </div>
+        <div class="threat-card" >
+          <div class="card-photo photo-port"></div>
+          <div class="building-name">PORT AUTHORITIES BUILDING</div>
+          <div style="font-family:'Courier New',monospace; margin:0.5rem 0; font-size:0.8rem;">1928 </div>
+          <span class="threat-tag-red">⚑ ENDANGERED · NEGLECT</span>
+        </div>
+        <div class="threat-card" >
+          <div class="card-photo photo-res"></div>
+          <div class="building-name">RESIDENTIAL BLOCKS</div>
+          <div style="font-family:'Courier New',monospace; margin:0.5rem 0; font-size:0.8rem;">1908 </div>
+          <span class="threat-tag-red">⚑ VULNERABLE · SEEPAGE</span>
+        </div>
+      </div>
+      
+      <div style="margin-top:2rem; padding:1rem; background:#bcaca0; border:2px solid #6b3e38; font-family:'Courier New',monospace; font-weight:900; text-align:center;">
+        ⚠ 22 BUILDINGS DOCUMENTED · ONLY 3% PROTECTED · 4 DEMOLISHED SINCE 1970
+        <div style="margin-top:0.8rem;">
+          <a href="https://www.yangonheritagetrust.org/threatened-buildings" target="_blank" class="link-learn" style="color:#4d2e2a;">→ FULL ENDANGERED REGISTER →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decay Meter Session -->
+    <section id="decay">
+      <div class="headline-large">
+        <span style="background:#2b2b2b; color:#efefef; padding:0 12px;">THE DECAY</span> METER · STRUCTURAL SURVEY
+      </div>
+      <div class="section-strap">
+        <span>◼︎ A FORENSIC READING · 22 SITES</span>
+        <span class="badge">GREYSCALE INDEX 1973</span>
+      </div>
+
+      <div style="margin-top:2rem;">
+        <div class="meter-item">
+          <span class="meter-building">SECRETARIAT</span>
+          <div class="meter-bar-bg"><div class="meter-fill" style="width:48%;"></div></div>
+          <span class="meter-percent">48%</span>
+          <a href="https://en.wikipedia.org/wiki/Secretariat,_Yangon" target="_blank" class="link-learn" style="font-size:0.9rem;">[ REPORT ]</a>
+        </div>
+        <div class="meter-item">
+          <span class="meter-building">STRAND</span>
+          <div class="meter-bar-bg"><div class="meter-fill" style="width:62%;"></div></div>
+          <span class="meter-percent">62%</span>
+          <a href="https://en.wikipedia.org/wiki/Strand_Hotel" target="_blank" class="link-learn" style="font-size:0.9rem;">[ REPORT ]</a>
+        </div>
+        <div class="meter-item">
+          <span class="meter-building">HIGH COURT</span>
+          <div class="meter-bar-bg"><div class="meter-fill" style="width:35%;"></div></div>
+          <span class="meter-percent">35%</span>
+          <a href="https://en.wikipedia.org/wiki/Yangon_High_Court" target="_blank" class="link-learn" style="font-size:0.9rem;">[ REPORT ]</a>
+        </div>
+        <div class="meter-item">
+          <span class="meter-building">BAHADUR SHAH</span>
+          <div class="meter-bar-bg"><div class="meter-fill" style="width:19%;"></div></div>
+          <span class="meter-percent">19%</span>
+          <a href="https://en.wikipedia.org/wiki/Bahadur_Shah_Park" target="_blank" class="link-learn" style="font-size:0.9rem;">[ REPORT ]</a>
+        </div>
+        <div class="meter-item">
+          <span class="meter-building">CENTRAL TEL.</span>
+          <div class="meter-bar-bg"><div class="meter-fill" style="width:41%;"></div></div>
+          <span class="meter-percent">41%</span>
+          <a href="https://en.wikipedia.org/wiki/Central_Telegraph_Office" target="_blank" class="link-learn" style="font-size:0.9rem;">[ REPORT ]</a>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:2.5rem; border-top:2px solid #b85c4a; padding-top:1.5rem;">
+        <span style="font-family:'Courier New',monospace; font-weight:800;">◼︎ AVERAGE CONDITION: 41.2% · 〓 58.8% LOST</span>
+        <a href="https://www.archdaily.com/search/projects?countries=mm" target="_blank"><span class="badge-red">FORENSIC UNIT 1973 →</span></a>
+      </div>
+    </section>
+
+    <!-- Explore Us Session -->
+    <section id="about">
+      <div class="headline-large">
+        <span style="background:#2b2b2b; color:#efefef; padding:0 12px;">ABOUT</span> THE HERITAGE TRUST
+      </div>
+      <div class="section-strap">
+        <span>◼︎ FOUNDED 1971 · YANGON</span>
+        <span class="badge">DOCUMENT · PRESERVE</span>
+      </div>
+      <div class="about-block">
+        <div class="about-title">WE ARE THE WITNESSES</div>
+        <p style="font-size:1.1rem; line-height:1.5; margin-bottom:1.2rem; font-family:'Times New Roman',serif;">
+          The <strong>Downtown Myanmar Heritage Trust</strong> was established in 1971 by a small group of architects, historians, and citizens. Our mission: to document, protect, and advocate for the colonial and Burmese architectural legacy of Yangon, Mandalay, and Pathein. In a decade of rapid, unplanned development, we stand as a counterweight—recording what is lost and fighting for what remains.
+        </p>
+        <p style="font-size:1.1rem; line-height:1.5; font-family:'Times New Roman',serif;">
+          We are non-political, non-profit, and entirely volunteer-led. Our archive holds over 2,000 photographs, 80 oral histories, and structural surveys of 22 key buildings. We publish the <em>Downtowner</em> broadsheet and lobby for heritage protection laws. Your support keeps the press running.
+        </p>
+        <div style="margin-top:1.8rem;">
+          <a href="./about_us.html" class="link-learn" style="font-size:1rem;">→ Explore About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us for More Session -->
+    <section id="contact">
+      <div class="headline-large">
+        <span style="background:#2b2b2b; color:#efefef; padding:0 12px;">CONTACT</span> · GET IN TOUCH
+      </div>
+      <div class="section-strap">
+        <span>◼︎ HERITAGE TRUST HEADQUARTERS</span>
+        <span class="badge-red">1973 DIRECTORY</span>
+      </div>
+      <div class="contact-block">
+  <div class="contact-grid">
+    <div class="contact-column">
+      <div class="contact-heading">✉ ADDRESS</div>
+      <p class="contact-text">
+        No. 42, Pansodan Street<br>
+        Yangon, Myanmar<br>
+        (Former Baptist Mission Press Building)
+      </p>
+      <p class="contact-text contact-details">
+        <span class="contact-label">TEL:</span> 01-23478 (Downtowner desk)<br>
+        <span class="contact-label">TELEX:</span> 4736 HTD
+      </p>
+    </div>
+    
+    <div class="contact-column">
+      <div class="contact-heading">✉ CORRESPONDENCE</div>
+      <p class="contact-text">
+        <strong>U Thant Lwin, Editor</strong><br>
+        heritage@downtowner.org.mm<br>
+        (telegram available)
+      </p>
+      <p class="contact-text contact-details">
+        <span class="contact-label">PRESS HOURS:</span> MON–FRI 09:00–17:00<br>
+        <span class="contact-label">SATURDAY:</span> By appointment
+      </p>
+    </div>
+  </div>
+  
+  <div class="contact-footer">
+    <a href="./contact_us.html#volunteer-form" class="cta-button contact-button">Contact Us To Volunteer</a>
+    <span class="contact-or">OR DIAL 01-23478</span>
+  </div>
+</div>
+    </section>
+  </div> 
+
+<!-- Disclaimer -->
+<div class="disclaimer-banner">
+  <div class="disclaimer-content">
+    <span class="disclaimer-text">CLASS PROJECT DISCLAIMER</span>
+  </div>
+  <div class="disclaimer-message">
+    <div class="disclaimer-message-track">
+      <div class="disclaimer-message-content">
+        <span>THIS WEBSITE IS A STUDENT PROJECT FOR EDUCATIONAL PURPOSES ONLY. ALL CONTENT, INCLUDING HISTORICAL FACTS, BUILDING CONDITIONS, AND ARCHIVAL MATERIALS, MAY CONTAIN INACCURACIES OR FICTIONAL ELEMENTS. </span>
+        <span class="disclaimer-emphasis">NOT AN ACTUAL ARTICLE OR OFFICIAL HERITAGE PUBLICATION.</span>
+        <span> • </span>
+      </div>
+      <div class="disclaimer-message-content">
+        <span>THIS WEBSITE IS A STUDENT PROJECT FOR EDUCATIONAL PURPOSES ONLY. ALL CONTENT, INCLUDING HISTORICAL FACTS, BUILDING CONDITIONS, AND ARCHIVAL MATERIALS, MAY CONTAIN INACCURACIES OR FICTIONAL ELEMENTS. </span>
+        <span class="disclaimer-emphasis">NOT AN ACTUAL ARTICLE OR OFFICIAL HERITAGE PUBLICATION.</span>
+        <span> • </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+ <!-- Footer -->
+  <footer class="light-vintage-footer">
+    <!-- Main grid -->
+    <div class="footer-grid">
+      <!-- Column 1: About & Contact -->
+      <div class="footer-col">
+        <div class="footer-logo">
+          DOWTOWN<span>HERITAGE</span>
+        </div>
+        <div class="footer-about">
+          Documenting and preserving Myanmar's colonial and Burmese architectural legacy since 1971. A non-profit, volunteer-led trust.
+        </div>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>No. 42, Pansodan Street, Yangon</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+95 1 23478 (Downtowner desk)</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>heritage@downtowner.org.mm</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Fri 09:00–17:00</span>
+          </div>
+        </div>
+        <div class="footer-stamp">
+          <i class="fas fa-stamp"></i> EST. 1971
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <div class="footer-heading">EXPLORE</div>
+        <ul class="footer-links">
+          <li><a href="./index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="./about_us.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="./heritage.html"><i class="fas fa-chevron-right"></i> Heritages</a></li>
+          <li><a href="./insights.html"><i class="fas fa-chevron-right"></i>Insights</a></li>
+          <li><a href="./contact_us.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Resources -->
+      <div class="footer-col">
+        <div class="footer-heading">RESOURCES</div>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Photo Archive</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Oral Histories</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Research Papers</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Annual Reports</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Press Coverage</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Heritage Map</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Social & Newsletter -->
+      <div class="footer-col">
+        <div class="footer-heading">FOLLOW</div>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Flickr"><i class="fab fa-flickr"></i></a>
+        </div>
+
+        <div class="footer-heading" style="margin-top: 1rem;">NEWSLETTER</div>
+        <div class="footer-newsletter">
+          <p style="font-family: 'Times New Roman', serif; font-size: 0.9rem; margin-bottom: 0.6rem; color: #2b2b2b;">
+            Get monthly updates on our work.
+          </p>
+          <div class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="your@telegram.mm">
+            <button class="newsletter-button"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Decorative divider -->
+    <div class="divider-dash"></div>
+
+    <!-- Footer bottom with legal links -->
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        <i class="far fa-copyright"></i> 1973–2025 DOWTOWN MYANMAR HERITAGE TRUST
+      </div>
+      <div class="footer-legal">
+        <a href="#">PRIVACY POLICY</a>
+        <a href="#">COOKIE POLICY</a>
+        <a href="#">TERMS & CONDITIONS</a>
+        <a href="#">ACCESSIBILITY</a>
+        <a href="#">SITEMAP</a>
+      </div>
+    </div>
+
+    <!-- Vintage credit line -->
+    <div style="text-align: center; margin-top: 1rem; font-size: 0.7rem; color: #5c2e2a; border-top: 1px dashed #b85c4a; padding-top: 1rem;">
+      <i class="fas fa-newspaper"></i> SET IN HOT METAL · PRINTED ON RECLAIMED NEWSprint · ALL PHOTOGRAPHS SIMULATED IN GREYSCALE
+    </div>
+  </footer>
+
+  
+</body>
+</html>
